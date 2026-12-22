@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive CV of Eman AlKassab — administration, secretarial and accounting experience.">
+<title>Eman AlKassab | Interactive CV</title>
+<style>
+:root{--ink:#302b35;--muted:#746b76;--paper:#fffdfb;--rose:#b94e63;--rose2:#f4dce0;--plum:#51405e;--line:#eadde0;--card:#fff;--shadow:0 18px 55px #4d344012}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(135deg,#f8edef,#f8f5f1 48%,#f1eaf2);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--rose);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--plum)}.wrap{max-width:1120px;margin:auto;padding:30px 22px 70px}.toolbar{display:flex;justify-content:flex-end;gap:10px;margin-bottom:16px}.btn{border:1px solid var(--line);background:#fff;color:var(--plum);border-radius:999px;padding:10px 16px;font-weight:650;cursor:pointer;text-decoration:none;font-size:14px}.btn:hover{background:var(--rose2)}.layout{display:grid;grid-template-columns:320px 1fr;gap:22px;align-items:start}.side,.main{background:var(--paper);border:1px solid #fff;border-radius:24px;box-shadow:var(--shadow)}.side{overflow:hidden;position:sticky;top:18px}.portrait{background:linear-gradient(145deg,#f6dfd4,#f7e9df);padding:26px 24px 8px;text-align:center}.portrait img{width:min(100%,220px);height:260px;object-fit:cover;object-position:center 24%;border-radius:110px 110px 28px 28px;border:7px solid #fff;box-shadow:0 12px 28px #6c48521c}.portrait .tag{margin:13px 0 4px;color:var(--rose);font-size:12px;letter-spacing:.17em;text-transform:uppercase;font-weight:750}.portrait h1{font:700 clamp(27px,4vw,36px)/1.1 Georgia,serif;margin:4px 0 10px;color:var(--plum)}.sidebody{padding:20px 25px 26px}.side h2,.section h2{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin:0 0 13px}.contact{display:grid;gap:12px}.contact a,.contact .item{display:flex;gap:11px;align-items:flex-start;color:var(--ink);text-decoration:none;font-size:14px}.ico{display:inline-grid;place-items:center;flex:0 0 30px;height:30px;border-radius:10px;background:var(--rose2);color:var(--plum);font-size:14px}.side hr{border:0;border-top:1px solid var(--line);margin:22px 0}.small{font-size:13px;color:var(--muted)}.main{padding:34px 38px}.eyebrow{color:var(--rose);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:750}.intro{font:400 18px/1.6 Georgia,serif;color:#625766;margin:10px 0 28px;max-width:680px}.section{padding:24px 0;border-top:1px solid var(--line)}.section h2{font-size:13px;margin-bottom:17px}.timeline{display:grid;gap:15px}.entry{display:grid;grid-template-columns:105px 1fr;gap:15px;padding:15px 16px;border:1px solid var(--line);border-radius:15px;background:#fff}.date{font-size:13px;font-weight:750;color:var(--rose)}.entry h3{margin:0;font-size:16px;color:var(--plum)}.entry p{margin:4px 0 0;color:var(--muted);font-size:14px}.pillrow{display:flex;flex-wrap:wrap;gap:9px}.pill{background:#f8edf0;color:#624b5b;padding:8px 12px;border-radius:999px;font-size:13px}.edu{display:grid;grid-template-columns:1fr 1fr;gap:11px}.edu article{padding:14px;border-radius:14px;background:#fbf4f4;border:1px solid #f1e3e5}.edu h3{font-size:14px;margin:0 0 4px;color:var(--plum)}.edu p{font-size:13px;color:var(--muted);margin:0}.accordion{border:1px solid var(--line);border-radius:14px;margin-top:12px;overflow:hidden}.accordion button{width:100%;text-align:left;padding:14px 16px;border:0;background:#fff;color:var(--plum);font:650 14px inherit;cursor:pointer;display:flex;justify-content:space-between}.accordion .content{display:none;padding:0 16px 14px;color:var(--muted);font-size:14px}.accordion.open .content{display:block}.footer{padding-top:22px;color:var(--muted);font-size:12px;text-align:center}.dark{--ink:#f7eff2;--muted:#c7b8c4;--paper:#211d27;--card:#2c2632;--rose:#ef91a2;--rose2:#49313e;--plum:#f2cbd4;--line:#493d4b;--shadow:0 18px 55px #0004;background:linear-gradient(135deg,#211d27,#302635)}.dark .entry,.dark .accordion button,.dark .edu article{background:#2b2531}.dark .pill{background:#49313e;color:#f5dce2}.dark .contact a{color:var(--ink)}.dark .portrait{background:linear-gradient(145deg,#49313e,#3c3143)}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.side{position:static}.sidebody{padding:18px 22px}.main{padding:27px 22px}.portrait img{height:235px;width:195px}.edu{grid-template-columns:1fr}}
+@media(max-width:480px){.wrap{padding:14px 12px 40px}.entry{grid-template-columns:1fr;gap:4px}.toolbar{justify-content:center}.main{border-radius:18px}.side{border-radius:18px}}
+@media print{body{background:white}.wrap{max-width:none;padding:0}.toolbar{display:none}.layout{grid-template-columns:260px 1fr;gap:12px}.side,.main{box-shadow:none;border:1px solid #ddd;position:static}.main{padding:22px}.side{break-inside:avoid}.section{break-inside:avoid}.entry,.edu article{break-inside:avoid}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="toolbar"><button class="btn" id="themeBtn" type="button">☾ Dark mode</button><button class="btn" type="button" onclick="window.print()">↓ Download / Print CV</button></div>
+ <div class="layout">
+  <aside class="side">
+   <div class="portrait">
+    <img src="https://raw.githubusercontent.com/imankassab-commits/id_photo/b1095f69fa4eaa3d6589294416ec4fcce01f925f/photo%20girl.jpg" alt="Illustration selected from Eman's GitHub link" onerror="this.style.display='none';document.getElementById('imgFallback').style.display='block'">
+    <div id="imgFallback" style="display:none;padding:35px 10px;color:#704d58">Illustration unavailable — connect to the internet to load it.</div>
+    <div class="tag">Curriculum Vitae</div><h1>Eman<br>AlKassab</h1>
+   </div>
+   <div class="sidebody">
+    <h2>Contact</h2>
+    <div class="contact">
+     <div class="item"><span class="ico">⌖</span><span>Al Sulaimaniah<br>Mamdouh Bin A.Aziz St.<br>Riyadh, Saudi Arabia</span></div>
+     <a href="tel:+966507853510"><span class="ico">☎</span><span>+966 50 785 3510</span></a>
+     <a href="mailto:iman.kassab@gmail.com"><span class="ico">✉</span><span>iman.kassab@gmail.com</span></a>
+    </div>
+    <hr><h2>Background</h2><div class="small">Born in Riyadh, Saudi Arabia<br>Nationality: Syrian</div>
+    <hr><h2>Core strengths</h2><div class="pillrow"><span class="pill">Administration</span><span class="pill">Secretarial support</span><span class="pill">Accounting</span><span class="pill">Computer programs</span><span class="pill">Internet</span><span class="pill">Arabic & English typing</span></div>
+   </div>
+  </aside>
+  <main class="main">
+   <div class="eyebrow">Professional profile</div>
+   <p class="intro">Administrative and secretarial experience across a vision center, a private school and a medical congress, supported by management education and additional training in computer applications and interior design.</p>
+   <section class="section" id="experience"><h2>Professional experience</h2>
+    <div class="timeline">
+     <article class="entry"><div class="date">1997 — 2001</div><div><h3>Secretary & Accountant</h3><p>Laser Vision Center</p><p>Certificate from L.V.C.</p></div></article>
+     <article class="entry"><div class="date">2005</div><div><h3>Office Secretary</h3><p>Al Thaqafah Private School</p></div></article>
+     <article class="entry"><div class="date">2007</div><div><h3>Secretary</h3><p>Pan Arab Liver Transplantation Congress</p><p>Certificate from PALT Society.</p></div></article>
+    </div>
+   </section>
+   <section class="section" id="education"><h2>Education & training</h2>
+    <div class="edu">
+     <article><h3>Bachelor of Management</h3><p>1992–1993 · Damascus, Syria</p></article>
+     <article><h3>High School Certificate</h3><p>1984 · Riyadh, Saudi Arabia</p></article>
+     <article><h3>Arabic / English Typing Certificate</h3><p>1993 · Syria</p></article>
+     <article><h3>English Courses</h3><p>American School, Syria · 1993–1994</p></article>
+     <article><h3>English Course</h3><p>Direct English Center · 2002 · Riyadh</p></article>
+     <article><h3>Interior Design Course</h3><p>New York Institute of Art & Design · 2015–2016 · Riyadh</p></article>
+     <article><h3>AutoCAD & 3D Max Programs</h3><p>New York Institute of Art & Design · 2015–2016</p></article>
+    </div>
+   </section>
+   <section class="section" id="skills"><h2>Additional skills</h2>
+    <div class="pillrow"><span class="pill">High experience with computer programs</span><span class="pill">Internet</span><span class="pill">AutoCAD</span><span class="pill">3D Max</span><span class="pill">Arabic typing</span><span class="pill">English typing</span></div>
+    <div class="accordion"><button type="button" aria-expanded="false">Certificates & professional development <span>＋</span></button><div class="content">The CV lists a Laser Vision Center certificate and a PALT Society certificate. It also lists typing, English-language, interior-design and software training.</div></div>
+   </section>
+   <div class="footer">Eman AlKassab · Riyadh, Saudi Arabia · <a href="mailto:iman.kassab@gmail.com">Contact by email</a></div>
+  </main>
+ </div>
+</div>
+<script>
+const themeBtn=document.getElementById('themeBtn');themeBtn.addEventListener('click',()=>{document.body.classList.toggle('dark');themeBtn.textContent=document.body.classList.contains('dark')?'☀ Light mode':'☾ Dark mode'});
+document.querySelectorAll('.accordion button').forEach(b=>b.addEventListener('click',()=>{const box=b.parentElement;box.classList.toggle('open');const opened=box.classList.contains('open');b.setAttribute('aria-expanded',opened);b.querySelector('span').textContent=opened?'−':'＋'}));
+</script>
+</body></html>
